@@ -120,7 +120,7 @@ A GitHub branch or commit URL is useful for viewing source code, but it is not a
 
 The following is the proposed author order for the associated manuscript. The order, names, affiliations, contact details, and contribution statements must be confirmed by all authors before the repository is treated as the definitive research record.
 
-1. **Rabnawaz Mallah** — ORCID: [0009-0004-0722-0193](https://orcid.org/0009-0004-0722-0193) — rabnawaz.faculty@aror.edu.pk
+1. **Rabnawaz Mallah** — ORCID: [0000-0002-1234-3903](https://orcid.org/0000-0002-1234-3903) — rabnawaz.faculty@aror.edu.pk
 2. **Muhammad Ali** — ORCID: [0009-0009-2194-0230](https://orcid.org/0009-0009-2194-0230) — f25ari0880@aror.edu.pk
 3. **Ali Afzal** — ORCID: [0009-0009-0439-8355](https://orcid.org/0009-0009-0439-8355) — f25ari0882@aror.edu.pk
 4. **Iqrar Hussain** — ORCID: [0009-0001-1666-5547](https://orcid.org/0009-0001-1666-5547) — f25ari0903@aror.edu.pk
